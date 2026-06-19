@@ -1,0 +1,178 @@
+export type Locale = 'en' | 'es'
+
+export const translations: Record<Locale, Record<string, string>> = {
+  en: {
+    'game.title': 'Aleatory Chess',
+    'game.turn': "Turn: {color}'s",
+    'game.white': 'White',
+    'game.black': 'Black',
+    'game.status.check': 'Check!',
+    'game.status.checkmate': 'Checkmate! {winner} wins!',
+    'game.status.stalemate': 'Stalemate! Draw!',
+    'game.status.playing': 'Playing',
+    'game.move_history': 'Move History',
+    'game.no_moves': 'No moves yet',
+    'game.new_game': 'New Game',
+    'game.resign': 'Resign',
+    'game.draw_offer': 'Offer Draw',
+    'game.game_over': 'Game Over',
+    'game.move_number': 'Move {n}',
+    'game.turn_banner': "{color}'s Turn",
+
+    'reserve.title': 'Reserve',
+    'reserve.empty': 'No pieces in reserve',
+    'reserve.place': 'Place on Board',
+    'reserve.select_square': 'Select a square on the board',
+    'reserve.click_piece': 'Click a piece to place',
+    'reserve.cancel': 'Cancel',
+    'reserve.available': '{n} piece(s) available',
+    'reserve.hint': 'Captured pieces can be placed on their original starting square.',
+
+    'transform.title': 'Random Transform',
+    'transform.available': 'Free Transform (once per game)',
+    'transform.used': 'Transform already used',
+    'transform.select_piece': 'Select a piece to transform',
+    'transform.result': 'Transformed! {old} → {new}',
+    'transform.cancel': 'Cancel',
+    'transform.not_available': 'No valid pieces to transform',
+    'transform.hint': 'Free action! You can still move after transforming.',
+
+    'piece.king': 'King',
+    'piece.queen': 'Queen',
+    'piece.rook': 'Rook',
+    'piece.bishop': 'Bishop',
+    'piece.knight': 'Knight',
+    'piece.pawn': 'Pawn',
+
+    'promotion.title': 'Pawn Promotion',
+    'promotion.select': 'Select promotion piece:',
+
+    'action.place': 'Place',
+    'action.transform': 'Transform',
+    'action.waiting': 'Waiting...',
+
+    'lang.switch': 'Español',
+
+    'rules.title': 'Aleatory Chess — Rules',
+    'rules.standard_title': 'Standard Chess Rules',
+    'rules.standard_text': 'All standard chess rules apply: movement, capture, castling, en passant, pawn promotion, check, checkmate, and stalemate.',
+    'rules.reserve_title': '1. Reserve System (Capture & Reuse)',
+    'rules.reserve_text': 'When you capture an opponent piece, it goes into your Reserve.',
+    'rules.reserve_place': 'Instead of moving, click "Place on Board" to deploy the captured piece onto its original starting square.',
+    'rules.reserve_example': 'Example: A captured Queen can only be placed on d1 (White) / d8 (Black). You must have moved your original piece out first.',
+    'rules.reserve_constraint': 'Pawns deploy on your starting pawn row. Only empty squares. Cannot place into check.',
+    'rules.transform_title': '2. Random Transform (once per game)',
+    'rules.transform_text': 'Once per game, you may randomly transform one of your pieces into another type.',
+    'rules.transform_free': 'This is a FREE action — you can still make your regular move after transforming.',
+    'rules.transform_effect': 'The piece changes randomly: Queen, Rook, Bishop, Knight, or Pawn (cannot stay the same).',
+    'rules.transform_cannot': 'Cannot transform the King or a pawn on the promotion rank.',
+    'rules.start': 'Start Game!',
+
+    'turn.white': "White's Turn",
+    'turn.black': "Black's Turn",
+    'turn.check': 'Check!',
+    'turn.checkmate': 'Checkmate!',
+    'turn.stalemate': 'Draw — Stalemate',
+    'turn.place': 'Choose a square to deploy your piece',
+    'turn.transform': 'Choose a piece to transform',
+
+    'ai.mode': 'Game Mode',
+    'ai.vs_human': 'vs Human',
+    'ai.vs_ai': 'vs AI',
+    'ai.easy': 'Easy',
+    'ai.medium': 'Medium',
+    'ai.thinking': 'AI is thinking...',
+  },
+  es: {
+    'game.title': 'Ajedrez Aleatorio',
+    'game.turn': 'Turno: {color}',
+    'game.white': 'Blancas',
+    'game.black': 'Negras',
+    'game.status.check': '¡Jaque!',
+    'game.status.checkmate': '¡Jaque mate! ¡Ganan {winner}!',
+    'game.status.stalemate': '¡Ahogado! ¡Empate!',
+    'game.status.playing': 'Jugando',
+    'game.move_history': 'Historial de Movimientos',
+    'game.no_moves': 'Sin movimientos aún',
+    'game.new_game': 'Nueva Partida',
+    'game.resign': 'Rendirse',
+    'game.draw_offer': 'Ofrecer Tablas',
+    'game.game_over': 'Juego Terminado',
+    'game.move_number': 'Movimiento {n}',
+    'game.turn_banner': 'Turno de {color}',
+
+    'reserve.title': 'Reserva',
+    'reserve.empty': 'No hay piezas en reserva',
+    'reserve.place': 'Colocar en el Tablero',
+    'reserve.select_square': 'Selecciona una casilla en el tablero',
+    'reserve.click_piece': 'Haz clic en una pieza para colocar',
+    'reserve.cancel': 'Cancelar',
+    'reserve.available': '{n} pieza(s) disponible(s)',
+    'reserve.hint': 'Las piezas capturadas se colocan en su casilla inicial.',
+
+    'transform.title': 'Transformación Aleatoria',
+    'transform.available': 'Transformar Gratis (una vez)',
+    'transform.used': 'Transformación ya usada',
+    'transform.select_piece': 'Selecciona una pieza para transformar',
+    'transform.result': '¡Transformado! {old} → {new}',
+    'transform.cancel': 'Cancelar',
+    'transform.not_available': 'No hay piezas válidas para transformar',
+    'transform.hint': '¡Acción gratis! Puedes mover después de transformar.',
+
+    'piece.king': 'Rey',
+    'piece.queen': 'Reina',
+    'piece.rook': 'Torre',
+    'piece.bishop': 'Alfil',
+    'piece.knight': 'Caballo',
+    'piece.pawn': 'Peón',
+
+    'promotion.title': 'Promoción de Peón',
+    'promotion.select': 'Selecciona la pieza para promover:',
+
+    'action.place': 'Colocar',
+    'action.transform': 'Transformar',
+    'action.waiting': 'Esperando...',
+
+    'lang.switch': 'English',
+
+    'rules.title': 'Ajedrez Aleatorio — Reglas',
+    'rules.standard_title': 'Reglas Estándar de Ajedrez',
+    'rules.standard_text': 'Todas las reglas estándar aplican: movimiento, captura, enroque, captura al paso, promoción de peón, jaque, jaque mate y ahogado.',
+    'rules.reserve_title': '1. Sistema de Reserva (Capturar y Reutilizar)',
+    'rules.reserve_text': 'Cuando capturas una pieza enemiga, va a tu Reserva.',
+    'rules.reserve_place': 'En vez de mover, haz clic en "Colocar en el Tablero" para poner la pieza capturada en su casilla de origen.',
+    'rules.reserve_example': 'Ejemplo: Una Reina capturada solo se coloca en d1 (Blancas) / d8 (Negras). Debes haber movido tu pieza original primero.',
+    'rules.reserve_constraint': 'Los peones se colocan en tu fila inicial. Solo casillas vacías. No se puede colocar en jaque.',
+    'rules.transform_title': '2. Transformación Aleatoria (una vez por partida)',
+    'rules.transform_text': 'Una vez por partida, puedes transformar aleatoriamente una de tus piezas en otro tipo.',
+    'rules.transform_free': '¡Es una acción GRATUITA! Puedes hacer tu movimiento normal después de transformar.',
+    'rules.transform_effect': 'La pieza cambia aleatoriamente: Reina, Torre, Alfil, Caballo o Peón (no puede quedar igual).',
+    'rules.transform_cannot': 'No se puede transformar al Rey ni a un peón en fila de promoción.',
+    'rules.start': '¡Comenzar Partida!',
+
+    'turn.white': 'Turno de Blancas',
+    'turn.black': 'Turno de Negras',
+    'turn.check': '¡Jaque!',
+    'turn.checkmate': '¡Jaque Mate!',
+    'turn.stalemate': 'Empate — Ahogado',
+    'turn.place': 'Elige una casilla para colocar tu pieza',
+    'turn.transform': 'Elige una pieza para transformar',
+
+    'ai.mode': 'Modo de Juego',
+    'ai.vs_human': 'vs Humano',
+    'ai.vs_ai': 'vs IA',
+    'ai.easy': 'Fácil',
+    'ai.medium': 'Medio',
+    'ai.thinking': 'La IA está pensando...',
+  },
+}
+
+export function t(locale: Locale, key: string, params?: Record<string, string>): string {
+  let text = translations[locale][key] ?? key
+  if (params) {
+    for (const [k, v] of Object.entries(params)) {
+      text = text.replace(`{${k}}`, v)
+    }
+  }
+  return text
+}
